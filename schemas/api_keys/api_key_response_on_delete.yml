@@ -51,7 +51,7 @@ properties:
   ip_whitelist_mode:
     allOf:
       - $ref: "./api_key_ip_whitelist_mode.yml"
-    description: Present only when the key is in a monitor mode (`monitor_ips` or `monitor`). Absent means `enforce`.
+    description: Present only when the key is in a monitor mode (`monitor_strict` or `monitor`). Absent means `enforce`.
     example: monitor
   expires_at:
     type: [integer, "null"]
