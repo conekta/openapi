@@ -19,7 +19,7 @@ properties:
     allOf:
       - $ref: "./api_key_ip_whitelist_mode.yml"
     description: |
-      Sets what happens when the key is used from an IP outside its `ip_whitelist`: `enforce` rejects the request, `monitor_strict` and `monitor` allow it and alert. Only private keys accept it.
+      Sets what happens when the key is used from an IP outside its `ip_whitelist`: `enforce` rejects the request, `monitor_strict` and `monitor` allow it. All three modes can alert. Only private keys accept it.
   expires_in_seconds:
     type: integer
     minimum: 0
