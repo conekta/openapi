@@ -17022,7 +17022,7 @@ components:
             - `enforce` (default): the request is rejected with 401, and every new IP outside the whitelist triggers an alert saying the requests were rejected.
             - `monitor_strict`: the request is allowed, and every new IP outside the whitelist triggers an alert.
             - `monitor`: the request is allowed, and an alert is triggered only for suspicious IPs: anonymization networks or known malicious networks; a country or network not seen before for the key (the countries and networks of the whitelist count as already seen); money movement or account changes such as payouts, transfers, refunds or webhook changes; reading many distinct resources in a short time; or a card-testing pattern such as many declines. Token creation (`POST /tokens`) never triggers an alert in this mode.
-            Each IP alerts at most once per key. Urgent alerts (money movement or activity associated with known attacks) can repeat for the same IP, at most once an hour per key, and are always emailed. Activity associated with known attacks is alerted for any IP and any live private key, whitelisted or not.
+            Each IP alerts at most once per key. Urgent alerts (money movement or activity associated with known attacks) can repeat for the same IP, at most once an hour per key, and are always emailed. Activity associated with known attacks is alerted for any IP on any live private key, and on any key that has an IP whitelist.
             Alerts appear in the Panel notifications; other alerts are emailed at most once a week per company.
             Use a monitor mode to check which IPs a key is really used from before enforcing the whitelist.
           enum:
@@ -17231,7 +17231,7 @@ components:
               - `enforce` (default): the request is rejected with 401, and every new IP outside the whitelist triggers an alert saying the requests were rejected.
               - `monitor_strict`: the request is allowed, and every new IP outside the whitelist triggers an alert.
               - `monitor`: the request is allowed, and an alert is triggered only for suspicious IPs: anonymization networks or known malicious networks; a country or network not seen before for the key (the countries and networks of the whitelist count as already seen); money movement or account changes such as payouts, transfers, refunds or webhook changes; reading many distinct resources in a short time; or a card-testing pattern such as many declines. Token creation (`POST /tokens`) never triggers an alert in this mode.
-              Each IP alerts at most once per key. Urgent alerts (money movement or activity associated with known attacks) can repeat for the same IP, at most once an hour per key, and are always emailed. Activity associated with known attacks is alerted for any IP and any live private key, whitelisted or not.
+              Each IP alerts at most once per key. Urgent alerts (money movement or activity associated with known attacks) can repeat for the same IP, at most once an hour per key, and are always emailed. Activity associated with known attacks is alerted for any IP on any live private key, and on any key that has an IP whitelist.
               Alerts appear in the Panel notifications; other alerts are emailed at most once a week per company.
               Use a monitor mode to check which IPs a key is really used from before enforcing the whitelist.
             enum:
@@ -17286,7 +17286,7 @@ components:
             - `enforce` (default): the request is rejected with 401, and every new IP outside the whitelist triggers an alert saying the requests were rejected.
             - `monitor_strict`: the request is allowed, and every new IP outside the whitelist triggers an alert.
             - `monitor`: the request is allowed, and an alert is triggered only for suspicious IPs: anonymization networks or known malicious networks; a country or network not seen before for the key (the countries and networks of the whitelist count as already seen); money movement or account changes such as payouts, transfers, refunds or webhook changes; reading many distinct resources in a short time; or a card-testing pattern such as many declines. Token creation (`POST /tokens`) never triggers an alert in this mode.
-            Each IP alerts at most once per key. Urgent alerts (money movement or activity associated with known attacks) can repeat for the same IP, at most once an hour per key, and are always emailed. Activity associated with known attacks is alerted for any IP and any live private key, whitelisted or not.
+            Each IP alerts at most once per key. Urgent alerts (money movement or activity associated with known attacks) can repeat for the same IP, at most once an hour per key, and are always emailed. Activity associated with known attacks is alerted for any IP on any live private key, and on any key that has an IP whitelist.
             Alerts appear in the Panel notifications; other alerts are emailed at most once a week per company.
             Use a monitor mode to check which IPs a key is really used from before enforcing the whitelist.
           enum:
@@ -17387,7 +17387,7 @@ components:
               - `enforce` (default): the request is rejected with 401, and every new IP outside the whitelist triggers an alert saying the requests were rejected.
               - `monitor_strict`: the request is allowed, and every new IP outside the whitelist triggers an alert.
               - `monitor`: the request is allowed, and an alert is triggered only for suspicious IPs: anonymization networks or known malicious networks; a country or network not seen before for the key (the countries and networks of the whitelist count as already seen); money movement or account changes such as payouts, transfers, refunds or webhook changes; reading many distinct resources in a short time; or a card-testing pattern such as many declines. Token creation (`POST /tokens`) never triggers an alert in this mode.
-              Each IP alerts at most once per key. Urgent alerts (money movement or activity associated with known attacks) can repeat for the same IP, at most once an hour per key, and are always emailed. Activity associated with known attacks is alerted for any IP and any live private key, whitelisted or not.
+              Each IP alerts at most once per key. Urgent alerts (money movement or activity associated with known attacks) can repeat for the same IP, at most once an hour per key, and are always emailed. Activity associated with known attacks is alerted for any IP on any live private key, and on any key that has an IP whitelist.
               Alerts appear in the Panel notifications; other alerts are emailed at most once a week per company.
               Use a monitor mode to check which IPs a key is really used from before enforcing the whitelist.
             enum:
