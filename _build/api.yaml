@@ -6097,6 +6097,19 @@ paths:
         schema:
           type: integer
         style: form
+      - description: "Filters by the merchant's own reference of the order (exact\
+          \ match). The reference is not unique, so more than one order can be returned"
+        examples:
+          external_reference:
+            summary: Filters by the merchant's own reference
+            value: PO-2024-000123
+        explode: true
+        in: query
+        name: external_reference
+        required: false
+        schema:
+          type: string
+        style: form
       responses:
         "200":
           content:
@@ -21659,6 +21672,12 @@ components:
           $ref: "#/components/schemas/order_response_tax_lines"
         shipping_lines:
           $ref: "#/components/schemas/order_response_shipping_lines"
+        external_reference:
+          description: "Merchant's own reference for the order. It is not unique:\
+            \ several orders can share the same value."
+          example: PO-2024-000123
+          nullable: true
+          type: string
         fiscal_entity:
           $ref: "#/components/schemas/order_fiscal_entity_response"
         id:
@@ -22146,6 +22165,13 @@ components:
           items:
             $ref: "#/components/schemas/order_discount_lines_request"
           type: array
+        external_reference:
+          description: "Your own reference for the order, such as a purchase order\
+            \ or invoice number. It is not unique: several orders can share the same\
+            \ value. Longer values are truncated to 249 characters."
+          example: PO-2024-000123
+          maxLength: 249
+          type: string
         fiscal_entity:
           $ref: "#/components/schemas/order_fiscal_entity_request"
         line_items:
@@ -22282,6 +22308,13 @@ components:
           items:
             $ref: "#/components/schemas/order_discount_lines_request"
           type: array
+        external_reference:
+          description: "Your own reference for the order, such as a purchase order\
+            \ or invoice number. It is not unique: several orders can share the same\
+            \ value. Longer values are truncated to 249 characters."
+          example: PO-2024-000123
+          maxLength: 249
+          type: string
         fiscal_entity:
           $ref: "#/components/schemas/order_update_fiscal_entity_request"
         line_items:

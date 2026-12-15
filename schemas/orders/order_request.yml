@@ -29,6 +29,11 @@ properties:
     type: array
     items:
       $ref: order_discount_lines_request.yml
+  external_reference:
+    type: string
+    maxLength: 249
+    description: "Your own reference for the order, such as a purchase order or invoice number. It is not unique: several orders can share the same value. Longer values are truncated to 249 characters."
+    example: "PO-2024-000123"
   fiscal_entity:
     title: order_fiscal_entity_request
     type: object
