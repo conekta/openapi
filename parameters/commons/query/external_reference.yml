@@ -1,0 +1,10 @@
+in: query
+name: "external_reference"
+description: "Filters by the merchant's own reference of the order (exact match). The reference is not unique, so more than one order can be returned"
+required: false
+schema:
+  type: string
+examples:
+  external_reference:
+    summary: Filters by the merchant's own reference
+    value: "PO-2024-000123"

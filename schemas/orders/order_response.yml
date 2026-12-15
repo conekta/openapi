@@ -237,6 +237,10 @@ properties:
                   title: shipping_lines_data_response
                   allOf:
                     - $ref: ../../schemas/charges/shipping_order_response.yml
+  external_reference:
+    type: [string, "null"]
+    description: "Merchant's own reference for the order. It is not unique: several orders can share the same value."
+    example: "PO-2024-000123"
   fiscal_entity:
     type: [object, "null"]
     title: order_fiscal_entity_response
