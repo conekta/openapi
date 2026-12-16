@@ -22979,7 +22979,8 @@ components:
         external_reference:
           description: "Your own reference for the orders created from this checkout,\
             \ such as a purchase order or invoice number. It is not unique: several\
-            \ orders can share the same value. Longer values are truncated to 249 characters."
+            \ orders can share the same value. Longer values are truncated to 249\
+            \ characters."
           example: PO-2024-000123
           maxLength: 249
           type: string
