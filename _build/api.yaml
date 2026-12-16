@@ -22833,6 +22833,13 @@ components:
           example: 1680397724
           format: int64
           type: integer
+        external_reference:
+          description: "Merchant's own reference sent in the order_template. It is\
+            \ copied to the orders created from this checkout. It is not unique: several\
+            \ checkouts can share the same value."
+          example: PO-2024-000123
+          nullable: true
+          type: string
         failure_url:
           example: https://pay.conekta.com/failure
           type: string
@@ -22969,6 +22976,13 @@ components:
           type: string
         customer_info:
           $ref: "#/components/schemas/checkout_order_template_customer_info"
+        external_reference:
+          description: "Your own reference for the orders created from this checkout,\
+            \ such as a purchase order or invoice number. It is not unique: several\
+            \ orders can share the same value. Longer values are truncated to 249 characters."
+          example: PO-2024-000123
+          maxLength: 249
+          type: string
         line_items:
           description: They are the products to buy. Each contains the "unit price"
             and "quantity" parameters that are used to calculate the total amount

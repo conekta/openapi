@@ -44,6 +44,10 @@ properties:
     type: integer
     example: 1680397724
     format: int64
+  external_reference:
+    type: [string, "null"]
+    description: "Merchant's own reference sent in the order_template. It is copied to the orders created from this checkout. It is not unique: several checkouts can share the same value."
+    example: "PO-2024-000123"
   failure_url:
     type: string
     example: "https://pay.conekta.com/failure"

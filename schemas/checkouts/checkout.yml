@@ -95,6 +95,11 @@ properties:
         oneOf:
           - $ref: ../customers/customer_info.yml
           - $ref: ../customers/customer_info_just_customer_id.yml
+      external_reference:
+        type: string
+        maxLength: 249
+        description: "Your own reference for the orders created from this checkout, such as a purchase order or invoice number. It is not unique: several orders can share the same value. Longer values are truncated to 249 characters."
+        example: "PO-2024-000123"
       line_items:
         description: They are the products to buy. Each contains the "unit price" and "quantity" parameters that are used to calculate the total amount of the order.
         type: array
